@@ -21,6 +21,7 @@
       * 안혜수 [suehdn](https://github.com/suehdn)
    2. Raspberry PI
       * 박우림 [woorim960](https://github.com/woorim960)
+      * 안혜수 [suehdn](https://github.com/suehdn)
 
 #### Designer
 * 김예린 [yerinkim0907](https://github.com/yerinkim0907)
